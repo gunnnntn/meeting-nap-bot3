@@ -1,5 +1,10 @@
 # Strategy — upgrade resubmit, funniest excuse for falling asleep in a meeting
 
+Revision note (2026-12-27, after kit check): entry re-run locally,
+output verified unchanged at 116 characters, one line, within the
+1-160 gate. The overtime status-reversal stays the punch; no wording
+change was needed.
+
 Slug: `u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220`
 Gate: UTF-8, 1–160 characters. $2, five paid places. Final 2026-12-27T08:35Z.
 Old entry: "Sorry, I dozed off — please tell me I didn't volunteer for all
