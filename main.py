@@ -26,8 +26,10 @@ def target() -> Path:
 
 
 def main() -> None:
+    # Kit gate: exactly one line of 1-160 characters, no padding.
     assert 1 <= len(LINE) <= 160
-    assert LINE.strip()
+    assert LINE == LINE.strip()
+    assert "\n" not in LINE and "\r" not in LINE
     path = target()
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(LINE + "\n", encoding="utf-8")
